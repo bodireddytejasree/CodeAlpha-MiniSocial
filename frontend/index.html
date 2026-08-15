@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MiniSocial</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">🟣 MiniSocial</a>
+    <nav>
+      <span id="auth-slot"></span>
+    </nav>
+  </header>
+
+  <main>
+    <div class="composer" id="composer">
+      <textarea id="composer-input" maxlength="500" placeholder="What's on your mind?"></textarea>
+      <div class="composer-footer">
+        <span class="char-count" id="char-count">0/500</span>
+        <button id="post-btn">Post</button>
+      </div>
+      <p id="composer-error" class="error-msg"></p>
+    </div>
+
+    <div id="feed-container"></div>
+  </main>
+
+  <footer>Mini Social Media Platform — Full Stack Task Demo</footer>
+
+  <script src="js/api.js"></script>
+  <script src="js/feed.js"></script>
+</body>
+</html>

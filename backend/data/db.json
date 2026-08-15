@@ -1,0 +1,180 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ava Chen",
+      "username": "ava",
+      "email": "ava@example.com",
+      "bio": "Building things, one commit at a time.",
+      "password_hash": "$2a$10$fri0w81dINkuHJgjSRrmLergIRZO2jD3wd6iD6Ja87C38.fL8Emzu",
+      "created_at": "2026-08-15T02:57:25.708Z"
+    },
+    {
+      "id": 2,
+      "name": "Marco Diaz",
+      "username": "marco",
+      "email": "marco@example.com",
+      "bio": "Coffee, hiking, and side projects.",
+      "password_hash": "$2a$10$fri0w81dINkuHJgjSRrmLergIRZO2jD3wd6iD6Ja87C38.fL8Emzu",
+      "created_at": "2026-08-15T02:57:25.709Z"
+    },
+    {
+      "id": 3,
+      "name": "Priya Nair",
+      "username": "priya",
+      "email": "priya@example.com",
+      "bio": "Design nerd. Cat parent.",
+      "password_hash": "$2a$10$fri0w81dINkuHJgjSRrmLergIRZO2jD3wd6iD6Ja87C38.fL8Emzu",
+      "created_at": "2026-08-15T02:57:25.709Z"
+    },
+    {
+      "id": 4,
+      "name": "Bodireddy Tejasree",
+      "username": "tejasree1906",
+      "email": "2023cse.r31@svce.edu.in",
+      "password_hash": "$2a$10$j1sFfNU36VQO.a5.52o54u8b1oaKJDgfbmOq/WgYjZMxgcA4XP4SO",
+      "bio": "Good",
+      "created_at": "2026-08-15T03:28:22.271Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "content": "Just shipped a new feature — feeling good about this one!",
+      "created_at": "2026-08-14T23:57:25.709Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "content": "Anyone have good trail recommendations near the city?",
+      "created_at": "2026-08-15T00:57:25.709Z"
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "content": "Redesigned my portfolio site this weekend. Simpler is better.",
+      "created_at": "2026-08-15T01:57:25.709Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "content": "Coffee shop coding session ☕ — what's everyone working on?",
+      "created_at": "2026-08-15T02:37:25.709Z"
+    },
+    {
+      "id": 5,
+      "user_id": 4,
+      "content": "Hello! This is my first post.",
+      "created_at": "2026-08-15T03:37:02.690Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "post_id": 1,
+      "user_id": 2,
+      "content": "Nice! What did you build?",
+      "created_at": "2026-08-15T00:07:25.709Z"
+    },
+    {
+      "id": 2,
+      "post_id": 1,
+      "user_id": 3,
+      "content": "Congrats 🎉",
+      "created_at": "2026-08-15T00:27:25.709Z"
+    },
+    {
+      "id": 3,
+      "post_id": 2,
+      "user_id": 1,
+      "content": "The ridge trail out east is great this time of year.",
+      "created_at": "2026-08-15T01:17:25.709Z"
+    },
+    {
+      "id": 4,
+      "post_id": 3,
+      "user_id": 2,
+      "content": "Love the new look!",
+      "created_at": "2026-08-15T02:07:25.709Z"
+    },
+    {
+      "id": 5,
+      "post_id": 5,
+      "user_id": 4,
+      "content": "hi",
+      "created_at": "2026-08-15T03:38:14.214Z"
+    }
+  ],
+  "likes": [
+    {
+      "id": 1,
+      "post_id": 1,
+      "user_id": 2
+    },
+    {
+      "id": 2,
+      "post_id": 1,
+      "user_id": 3
+    },
+    {
+      "id": 3,
+      "post_id": 2,
+      "user_id": 1
+    },
+    {
+      "id": 4,
+      "post_id": 3,
+      "user_id": 1
+    },
+    {
+      "id": 5,
+      "post_id": 3,
+      "user_id": 2
+    },
+    {
+      "id": 6,
+      "post_id": 4,
+      "user_id": 3
+    },
+    {
+      "id": 7,
+      "post_id": 5,
+      "user_id": 4
+    }
+  ],
+  "follows": [
+    {
+      "id": 1,
+      "follower_id": 1,
+      "following_id": 2
+    },
+    {
+      "id": 2,
+      "follower_id": 1,
+      "following_id": 3
+    },
+    {
+      "id": 3,
+      "follower_id": 2,
+      "following_id": 1
+    },
+    {
+      "id": 4,
+      "follower_id": 3,
+      "following_id": 1
+    },
+    {
+      "id": 5,
+      "follower_id": 3,
+      "following_id": 2
+    }
+  ],
+  "counters": {
+    "users": 4,
+    "posts": 5,
+    "comments": 5,
+    "likes": 7,
+    "follows": 5
+  }
+}
